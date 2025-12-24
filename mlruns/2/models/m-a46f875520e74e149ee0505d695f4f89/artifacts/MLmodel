@@ -1,0 +1,22 @@
+artifact_path: file:///D:/Projects/MLOps_YoutubeViewerSentiment/mlruns/2/models/m-a46f875520e74e149ee0505d695f4f89/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.7.0
+model_id: m-a46f875520e74e149ee0505d695f4f89
+model_size_bytes: 38397
+model_uuid: m-a46f875520e74e149ee0505d695f4f89
+prompts: null
+run_id: 8ff2da5bc0134ab2b5175eb265fefeaa
+utc_time_created: '2025-12-19 06:11:53.092691'

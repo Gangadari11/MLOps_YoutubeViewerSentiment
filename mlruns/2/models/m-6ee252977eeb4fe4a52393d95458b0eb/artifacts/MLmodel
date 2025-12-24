@@ -1,0 +1,22 @@
+artifact_path: file:///D:/Projects/MLOps_YoutubeViewerSentiment/mlruns/2/models/m-6ee252977eeb4fe4a52393d95458b0eb/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.12.5
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 2.1.3
+mlflow_version: 3.7.0
+model_id: m-6ee252977eeb4fe4a52393d95458b0eb
+model_size_bytes: 104744
+model_uuid: m-6ee252977eeb4fe4a52393d95458b0eb
+prompts: null
+run_id: 3852cece76fb4768a07c0c2d7cb72fef
+utc_time_created: '2025-12-19 05:58:15.672161'
